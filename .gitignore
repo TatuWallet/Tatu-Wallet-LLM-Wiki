@@ -221,3 +221,44 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+# ==========================================
+# Tatu Wallet LLM Wiki - Security & Privacy
+# ==========================================
+
+# Private source materials
+/raw/
+/private/
+
+# Obsidian local settings
+.obsidian/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Credentials and secrets
+secrets/
+credentials/
+credentials.json
+secrets.json
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Database dumps
+*.dump
+*.backup
+*.sqlite
+*.sqlite3
+
+# Logs
+*.log
+logs/
+
+# Operating system files
+.DS_Store
+Thumbs.db
