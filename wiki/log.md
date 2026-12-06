@@ -12,3 +12,143 @@
 - Definição da política de segurança.
 - Registro inicial das fontes.
 - Inicialização do bundle OKF v0.3.
+- INGEST: processamento do Laboratório 01 - RLS.
+- SOURCE: ingestão parcial do SRC-001.
+- SOURCE: consulta à documentação oficial SRC-004.
+- CREATE: conceito Row Level Security.
+- CREATE: conceito Security Policies.
+- CREATE: conceito Least Privilege.
+- CREATE: documentação do Laboratório 01.
+- INDEX: atualização dos índices.
+- LINT: verificação inicial de YAML e links internos.
+- REVIEW: revisão humana pendente.
+- INGEST: processamento do Laboratório 02 - MongoDB.
+- SOURCE: ingestão parcial do SRC-001.
+- SOURCE: ingestão do material didático SRC-005.
+- CREATE: conceito Document Modeling.
+- CREATE: conceito BSON.
+- CREATE: conceito Workload.
+- CREATE: conceito Embedding e Referencing.
+- CREATE: conceito MongoDB CRUD.
+- CREATE: conceito Schema Validation.
+- CREATE: comparação entre modelos relacional e documental.
+- CREATE: documentação do Laboratório 02.
+- INDEX: atualização dos índices de navegação.
+- LINT: verificação de YAML e links internos.
+- SECURITY: preservação da estrutura privada do banco.
+- REVIEW: revisão humana pendente.
+- INGEST: processamento do Laboratório 03 - Escalabilidade.
+- SOURCE: ingestão parcial do SRC-001.
+- SOURCE: ingestão do material didático SRC-006.
+- CREATE: conceito Database Scalability.
+- CREATE: conceito Scaling Strategies.
+- CREATE: conceito Connection Pooling.
+- CREATE: conceito B-tree Indexes.
+- CREATE: conceito Database Caching.
+- CREATE: conceito Read Replicas.
+- CREATE: conceito Sharding.
+- CREATE: conceito Table Partitioning.
+- CREATE: conceito Async Processing.
+- CREATE: conceito Polyglot Persistence.
+- CREATE: documentação do Laboratório 03.
+- LINK: integração com conceitos dos laboratórios anteriores.
+- INDEX: atualização dos índices de navegação.
+- LINT: verificação de YAML e links internos.
+- SECURITY: preservação das informações privadas.
+- REVIEW: revisão humana pendente.
+- INGEST: processamento do Laboratório 04 - Cache Aside.
+- SOURCE: ingestão parcial do SRC-001.
+- SOURCE: consulta à documentação oficial SRC-007.
+- SOURCE: inclusão da documentação Spring Data Redis - SRC-010.
+- CREATE: conceito Cache Aside.
+- CREATE: conceito Redis.
+- CREATE: conceito TTL.
+- CREATE: conceito Cache Hit e Cache Miss.
+- CREATE: conceito Cache Invalidation.
+- CREATE: conceito Cache Resilience.
+- CREATE: documentação do Laboratório 04.
+- UPDATE: conceito Database Caching.
+- LINK: integração com escalabilidade e segurança.
+- INDEX: atualização dos índices de navegação.
+- LINT: verificação de YAML e links internos.
+- SECURITY: preservação das informações privadas.
+- REVIEW: revisão humana pendente.
+- INGEST: processamento do Laboratório 05 - Object Storage.
+- SOURCE: ingestão parcial do SRC-001.
+- SOURCE: ingestão do material didático SRC-008.
+- CREATE: conceito Object Storage.
+- CREATE: comparação entre modelos de armazenamento.
+- CREATE: conceito S3 API.
+- CREATE: conceito Object Metadata e ETag.
+- CREATE: conceito Object Versioning.
+- CREATE: conceito Multipart Upload.
+- CREATE: conceito Object Lifecycle.
+- CREATE: conceito Object Durability.
+- CREATE: conceito Presigned URLs.
+- CREATE: conceito Object Storage Consistency.
+- CREATE: documentação do Laboratório 05.
+- UPDATE: conceito Polyglot Persistence.
+- LINK: integração com escalabilidade, cache e segurança.
+- INDEX: atualização dos índices de navegação.
+- LINT: verificação de YAML e links internos.
+- SECURITY: preservação das informações privadas.
+- REVIEW: revisão humana pendente.
+- INGEST: processamento do Laboratório 06.
+- SOURCE: conclusão da ingestão temática do SRC-001.
+- SOURCE: ingestão temática do material didático SRC-009.
+- CREATE: conceito Transactions.
+- CREATE: conceito ACID.
+- CREATE: conceito Transaction Isolation.
+- CREATE: conceito Optimistic Locking.
+- CREATE: conceito Pessimistic Locking.
+- CREATE: conceito Query Timeout.
+- CREATE: conceito Network Partitions.
+- CREATE: conceito CAP.
+- CREATE: conceito BASE.
+- CREATE: conceito Eventual Consistency.
+- CREATE: conceito Consistency Models.
+- CREATE: conceito PACELC.
+- CREATE: conceito Quorum.
+- CREATE: comparação entre bancos distribuídos.
+- CREATE: documentação do Laboratório 06.
+- UPDATE: conceito Read Replicas.
+- UPDATE: conceito Object Storage Consistency.
+- LINK: integração com os laboratórios anteriores.
+- INDEX: atualização dos índices.
+- LINT: verificação de YAML e links internos.
+- SECURITY: preservação das informações privadas.
+- MILESTONE: seis laboratórios representados na Wiki.
+- REVIEW: revisão humana pendente.
+- QUERY: execução inicial de seis consultas fundamentadas na Wiki.
+- QUERY: avaliação de relações entre diferentes laboratórios.
+- QUERY: teste de reconhecimento de conhecimento ausente.
+- DOCS: criação de docs/query-validation.md.
+- REVIEW: reprodução local e revisão humana pendentes.
+- QUERY: reprodução local da consulta Q03 no VS Code.
+- QUERY: relacionamento entre os laboratórios 03, 04, 05 e 06.
+- FIX: correção do formato das referências.
+- REVIEW: aprovação da resposta Q03.
+- REVIEW: demais consultas locais pendentes.
+- LINT: execução do validador no ambiente local.
+- LINT: 69 arquivos Markdown e 467 links internos verificados.
+- LINT: zero erros e zero avisos.
+- SECURITY: zero arquivos restritos rastreados pelo Git.
+- TEST: sete testes unitários aprovados.
+- DOCS: criação de docs/lint-validation.md.
+- ARCH: documentação da arquitetura da LLM Wiki.
+- ARCH: documentação dos processos INGEST, QUERY e LINT.
+- ARCH: documentação conceitual do Tatu Wallet.
+- ADR: registro das sete decisões arquiteturais.
+- INDEX: inclusão da arquitetura no índice principal.
+- DOCS: atualização do README.
+- REVIEW: validação local da nova estrutura pendente.
+- ARCH: integração dos oito documentos de arquitetura.
+- LINT: validação final executada no ambiente local.
+- LINT: 78 arquivos Markdown verificados.
+- LINT: 528 links internos e 83 referências de fontes.
+- LINT: zero erros e zero avisos.
+- SECURITY: zero arquivos restritos rastreados pelo Git.
+- TEST: sete testes unitários aprovados.
+- DOCS: registro dos resultados finais.
+- MILESTONE: implementação da LLM Wiki concluída.
+- REVIEW: revisão acadêmica final pendente.
